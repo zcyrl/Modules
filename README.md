@@ -1,28 +1,32 @@
 # Modules
 
-Root modules for Infinix XOS 16, by **Softbrick**.
+Root modules for Infinix XOS 16, by **Softbrick**. Tap a name to download, or get them from [Releases](https://github.com/zcyrl/Modules/releases).
 
-## Lockscreen Enhanced v1.1 (beta)
+| Module | What it does | Needs |
+|---|---|---|
+| **[Lockscreen Enhanced](https://github.com/zcyrl/Modules/raw/main/Lockscreen-Enhanced-v1.1.zip)** | Clear glass clock on the lock screen and always-on display, with a depth effect: digits go behind what stands in front in your wallpaper. Notifications stack at the bottom | Vector / LSPosed, 64-bit ARM |
+| **[Global Glass](https://github.com/zcyrl/Modules/raw/main/Global-Glass-v1.0.zip)** | Glass home screen: dock, icons (coloured, clear, tinted), Find & Ask pill, app open and close animation, clock and photo widgets | Vector / LSPosed |
+| **[Editable Control Panel](https://github.com/zcyrl/Modules/raw/main/Editable-Control-Panel-v1.0.zip)** | Glass control panel with tiles you can move, resize, add and remove. Glass notifications and volume panel | Vector / LSPosed |
+| **[Apps Glass](https://github.com/zcyrl/Modules/raw/main/Apps-Glass-v1.0.zip)** | Glass inside Claude, Gemini, WhatsApp, Telegram Gold, Reddit, X, Pinterest and Discord | Vector / LSPosed |
+| **[Music Bar](https://github.com/zcyrl/Modules/raw/main/Music-Bar-v1.0.zip)** | Glass music bar on the lock screen and always-on display, with a full player. Synced lyrics need BitChord | Vector / LSPosed |
+| **[Notifications Compact](https://github.com/zcyrl/Modules/raw/main/Notifications-Compact-v1.2.zip)** | Only the stacked lock screen notifications. Not needed with Lockscreen Enhanced or Music Bar, they include it | Vector / LSPosed |
+| **[Signal Icon Switch](https://github.com/zcyrl/Modules/raw/main/Signal-Icon-Switch-v1.2.zip)** | Shows or hides the signal bars: Settings > Status Bar > Mobile Signal | Vector |
+| **[iOS Status Bar](https://github.com/zcyrl/Modules/raw/main/iOS-Status-Bar-v1.3.zip)** | iOS-style wifi, signal, bluetooth and battery icons | Root only |
 
-**[Download](https://github.com/zcyrl/Modules/raw/main/Lockscreen-Enhanced-v1.1.zip)**
+All of them are **beta**. Flash one at a time and restart after each.
 
-- Clear glass lock screen clock, also on the always-on display
-- Depth effect: the digits go behind what stands in front in your wallpaper. Worked out on the phone, no internet needed
-- Notifications stack at the bottom
+## Install
 
-**Needs:** Infinix XOS 16, a 64-bit ARM phone, root (KernelSU or Magisk), and Vector or LSPosed.
+1. Root with KernelSU or Magisk, and install Vector or LSPosed if the table says so.
+2. Flash the zip in your root manager and restart.
 
-**Install**
-1. Flash the zip in your root manager and restart.
-2. In the lock screen wallpaper editor, switch **Depth Effect** on.
-3. Lock the phone, wake it and keep the screen on for up to a minute. The first time on each wallpaper is slow, then it is remembered.
+The glass modules switch themselves off after two starts that did not finish.
+
+## Lockscreen Enhanced: depth
+
+Switch **Depth Effect** on in the lock screen wallpaper editor. Then lock the phone, wake it and keep the screen on for up to a minute. The first time on each wallpaper is slow, then it is remembered.
 
 **Something wrong?** Tap the module's **Action** button and send `Download/lockscreen_report.txt`. Read it before you post it anywhere.
-
-**Changes in v1.1**
-- Slower phones get enough time to work out the depth effect
-- Fix for the clock missing on the lock screen
-- Report button
 
 ## Credits
 
